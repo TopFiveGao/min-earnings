@@ -1,0 +1,21 @@
+{
+  "name": "min-earnings",
+  "version": "1.0.0",
+  "description": "cjs tools",
+  "main": "index.js",
+  "scripts": {
+    "start": "npm run encrypt",
+    "preencrypt": "npx esbuild index.js --bundle --format=cjs --outfile=target.esbuild.js",
+    "encrypt": "npx javascript-obfuscator target.esbuild.js --output executor.js --config obfuscator-config.json",
+    "postencrypt": "rimraf target.esbuild.js"
+  },
+  "keywords": [],
+  "author": "auto",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "javascript-obfuscator": "^5.12.0",
+    "rimraf": "^6.1.4"
+  }
+}

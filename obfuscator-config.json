@@ -1,0 +1,7 @@
+{
+    "stringArray": true,
+    "stringArrayThreshold": 1,
+    "stringArrayEncoding": [
+        "rc4"
+    ]
+}
